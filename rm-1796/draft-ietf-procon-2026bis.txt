@@ -4,11 +4,11 @@
 
 procon                                                           R. Salz
 Internet-Draft                                       Akamai Technologies
-Obsoletes: 2026, 5657, 6410, 7100, 7127, 8789,                S. Bradner
-           9282 (if approved)               Harvard University (retired)
-Updates: 7475 (if approved)                              9 November 2026
+Obsoletes: 1796, 2026, 5657, 6410, 7100, 7127,                S. Bradner
+           8789, 9282 (if approved)         Harvard University (retired)
+Updates: 7475 (if approved)                             11 December 2026
 Intended status: Best Current Practice                                  
-Expires: 13 May 2027
+Expires: 14 June 2027
 
 
                      The Internet Standards Process
@@ -23,10 +23,10 @@ Abstract
    process.  It also addresses the intellectual property rights and
    copyright issues associated with the standards process.
 
-   This document obsoletes RFC 2026, RFC 5657, RFC 6410, RFC 7100, RFC
-   7127, RFC 8789, and RFC 9282.  It also includes the changes from RFC
-   7475.  If this document and [_2418bis] are published as RFCs, then
-   taken together the two of them make RFC 7475 obsolete.
+   This document obsoletes RFC 1796, RFC 2026, RFC 5657, RFC 6410, RFC
+   7100, RFC 7127, RFC 8789, and RFC 9282.  It also includes the changes
+   from RFC 7475.  If this document and [_2418bis] are published as
+   RFCs, then taken together the two of them make RFC 7475 obsolete.
 
 About This Document
 
@@ -53,7 +53,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 13 May 2027.
+   This Internet-Draft will expire on 14 June 2027.
 
 Copyright Notice
 
@@ -288,12 +288,6 @@ Table of Contents
    track specifications are not subject to the rules for Internet
    standardization.  Non-standards track specifications may be published
    as "Experimental" or "Informational" RFCs; see Section 6.2.
-
-   In addition, not all RFCs are standards track documents, and not all
-   standards track documents reach the level of Internet Standard.  In
-   the same way, not all RFCs which describe current practices have been
-   given the review and approval to become BCPs.  See [RFC1796] for
-   further information.
 
    The full list of all RFCs, including the subseries, and lists
    organized by status, can be found at [RFCED].
@@ -1225,6 +1219,7 @@ Table of Contents
       Change appeal deadline to 60 days (isue #90) (Sean).
 
    *  Draft 13: Published RFCs do not remove the draft (C.  M.  Heard)
+      Remove redundant paragraph; obsolete RFC 1796.
 
 14.2.  Individual draft
 
@@ -1318,10 +1313,6 @@ Table of Contents
               Refer Normatively to Documents at a Lower Level", BCP 97,
               RFC 8067, DOI 10.17487/RFC8067, January 2017,
               <https://www.rfc-editor.org/info/rfc8067>.
-
-   [RFC1796]  Huitema, C., Postel, J., and S. Crocker, "Not All RFCs are
-              Standards", RFC 1796, DOI 10.17487/RFC1796, April 1995,
-              <https://www.rfc-editor.org/rfc/rfc1796>.
 
    [RFC8712]  Camarillo, G. and J. Livingood, "The IETF-ISOC
               Relationship", RFC 8712, DOI 10.17487/RFC8712, February
