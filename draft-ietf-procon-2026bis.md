@@ -10,7 +10,7 @@ workgroup: procon
 keyword: process
 stand_alone: yes
 smart_quotes: no
-obsoletes: 2026, 5657, 6410, 7100, 7127, 8789, 9282
+obsoletes: 1796, 2026, 5657, 6410, 7100, 7127, 8789, 9282
 updates: 7475
 pi: [toc, sortrefs, symrefs]
 
@@ -56,7 +56,8 @@ document between stages, and the types of documents used during this
 process. It also addresses the intellectual property rights and
 copyright issues associated with the standards process.
 
-This document obsoletes RFC 2026, RFC 5657, RFC 6410, RFC 7100, RFC 7127,
+This document obsoletes RFC 1796,
+RFC 2026, RFC 5657, RFC 6410, RFC 7100, RFC 7127,
 RFC 8789, and
 RFC 9282.  It also includes the changes from
 RFC 7475.
@@ -227,11 +228,6 @@ should or will become Internet Standards or BCPs. Such non-standards
 track specifications are not subject to the rules for Internet
 standardization. Non-standards track specifications may be published
 as "Experimental" or "Informational" RFCs; see {{sec42}}.
-
-In addition, not all RFCs are standards track documents, and not all
-standards track documents reach the level of Internet Standard. In the same
-way, not all RFCs which describe current practices have been given the review
-and approval to become BCPs. See {{!RFC1796}} for further information.
 
 The full list of all RFCs, including the subseries, and lists organized
 by status, can be found at {{RFCED}}.
@@ -1190,6 +1186,7 @@ Change appeal deadline to 60 days (isue #90) (Sean).
 
 - Draft 13:
 Published RFCs do not remove the draft (C. M. Heard)
+Remove redundant paragraph; obsolete RFC 1796.
 
 ## Individual draft
 
