@@ -10,7 +10,7 @@ workgroup: procon
 keyword: process
 stand_alone: yes
 smart_quotes: no
-obsoletes: 2026, 5657, 6410, 7100, 7127, 8789, 9282
+obsoletes: 1311, 1796, 2026, 5657, 6410, 7100, 7127, 8789, 9282
 updates: 7475
 pi: [toc, sortrefs, symrefs]
 
@@ -56,7 +56,8 @@ document between stages, and the types of documents used during this
 process. It also addresses the intellectual property rights and
 copyright issues associated with the standards process.
 
-This document obsoletes RFC 2026, RFC 5657, RFC 6410, RFC 7100, RFC 7127,
+This document obsoletes RFC 1311, RFC 1796,
+RFC 2026, RFC 5657, RFC 6410, RFC 7100, RFC 7127,
 RFC 8789, and
 RFC 9282.  It also includes the changes from
 RFC 7475.
@@ -209,7 +210,7 @@ For information about the input format, style guide, and
 supported output formats see {{RFCED}}.
 
 Some RFCs document an "Internet Standard." These RFCs form the "STD"
-subseries of the RFC series {{?RFC1311}}. When a specification has been
+subseries of the RFC series. When a specification has been
 adopted as an Internet Standard, it is given the additional label
 "STD xxx" (see {{sec413}}).
 
@@ -221,17 +222,15 @@ been adopted as a BCP, it is given the
 additional label "BCP xxx" (see {{sec5}}).
 
 Each entry in the STD or BCP subseries may have more than one RFC.
+When a document that is part of a subseries is obsoleted by a later
+RFC, the older document is removed from the subseries and
+replaced by the new RFC.
 
 Not all specifications of protocols or services for the Internet
 should or will become Internet Standards or BCPs. Such non-standards
 track specifications are not subject to the rules for Internet
 standardization. Non-standards track specifications may be published
 as "Experimental" or "Informational" RFCs; see {{sec42}}.
-
-In addition, not all RFCs are standards track documents, and not all
-standards track documents reach the level of Internet Standard. In the same
-way, not all RFCs which describe current practices have been given the review
-and approval to become BCPs. See {{!RFC1796}} for further information.
 
 The full list of all RFCs, including the subseries, and lists organized
 by status, can be found at {{RFCED}}.
@@ -1190,6 +1189,8 @@ Change appeal deadline to 60 days (isue #90) (Sean).
 
 - Draft 13:
 Published RFCs do not remove the draft (C. M. Heard)
+Incorporate what's relevant from RFC 1311 and obsolete it.
+Remove redundant paragraph; obsolete RFC 1796.
 
 ## Individual draft
 
