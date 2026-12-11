@@ -40,6 +40,9 @@ informative:
     RFCED:
       title: RFC Editor
       target: https://www.rfc-editor.org/
+    REQUIRED:
+      title: Required Content
+      target: https://authors.ietf.org/en/required-content
     ETHERNET:
       title: IEEE Standard for Ethernet
       author:
@@ -252,9 +255,8 @@ timeout period.
 
 The format of an Internet-Draft is mostly the same as for an RFC.
 Full details, including the naming conventions and required contents, can be
-found at {{RFCED}}.  Of particular importance is the legal boilerplate
-and copyright as described in the "Copyright Notice" section of
-[https://authors.ietf.org/en/required-content](https://authors.ietf.org/en/required-content).
+found at {{REQUIRED}}.  Of particular importance is the legal boilerplate
+and copyright as described in the "Copyright Notice" section there.
 
 Internet-Drafts have no formal status, and are subject to change or
 removal at any time.  They are working documents and have no official
@@ -1190,6 +1192,7 @@ Change appeal deadline to 60 days (isue #90) (Sean).
 
 - Draft 13:
 Published RFCs do not remove the draft (C. M. Heard)
+Required content is found at authors.ietf.org (Jean Mahoney).
 
 ## Individual draft
 
