@@ -4,8 +4,8 @@
 
 procon                                                           R. Salz
 Internet-Draft                                       Akamai Technologies
-Obsoletes: 1311, 2026, 5657, 6410, 7100, 7127,                S. Bradner
-           8789, 9282 (if approved)         Harvard University (retired)
+Obsoletes: 1311, 1796, 2026, 5657, 6410, 7100,                S. Bradner
+           7127, 8789, 9282 (if approved)   Harvard University (retired)
 Updates: 7475 (if approved)                             11 December 2026
 Intended status: Best Current Practice                                  
 Expires: 14 June 2027
@@ -23,10 +23,11 @@ Abstract
    process.  It also addresses the intellectual property rights and
    copyright issues associated with the standards process.
 
-   This document obsoletes RFC 1311, RFC 2026, RFC 5657, RFC 6410, RFC
-   7100, RFC 7127, RFC 8789, and RFC 9282.  It also includes the changes
-   from RFC 7475.  If this document and [_2418bis] are published as
-   RFCs, then taken together the two of them make RFC 7475 obsolete.
+   This document obsoletes RFC 1311, RFC 1796, RFC 2026, RFC 5657, RFC
+   6410, RFC 7100, RFC 7127, RFC 8789, and RFC 9282.  It also includes
+   the changes from RFC 7475.  If this document and [_2418bis] are
+   published as RFCs, then taken together the two of them make RFC 7475
+   obsolete.
 
 About This Document
 
@@ -270,9 +271,9 @@ Table of Contents
    and supported output formats see [RFCED].
 
    Some RFCs document an "Internet Standard."  These RFCs form the "STD"
-   subseries of the RFC series [RFC1311].  When a specification has been
-   adopted as an Internet Standard, it is given the additional label
-   "STD xxx" (see Section 6.1.2).
+   subseries of the RFC series.  When a specification has been adopted
+   as an Internet Standard, it is given the additional label "STD xxx"
+   (see Section 6.1.2).
 
    Some RFCs standardize the results of community deliberations about
    statements of principle or conclusions about what is the best way to
@@ -291,12 +292,6 @@ Table of Contents
    track specifications are not subject to the rules for Internet
    standardization.  Non-standards track specifications may be published
    as "Experimental" or "Informational" RFCs; see Section 6.2.
-
-   In addition, not all RFCs are standards track documents, and not all
-   standards track documents reach the level of Internet Standard.  In
-   the same way, not all RFCs which describe current practices have been
-   given the review and approval to become BCPs.  See [RFC1796] for
-   further information.
 
    The full list of all RFCs, including the subseries, and lists
    organized by status, can be found at [RFCED].
@@ -1228,7 +1223,8 @@ Table of Contents
       Change appeal deadline to 60 days (isue #90) (Sean).
 
    *  Draft 13: Published RFCs do not remove the draft (C.  M.  Heard)
-      Incorporate what's relevant from RFC 1311 and obsolete it.
+      Incorporate what's relevant from RFC 1311 and obsolete it.  Remove
+      redundant paragraph; obsolete RFC 1796.
 
 14.2.  Individual draft
 
@@ -1323,10 +1319,6 @@ Table of Contents
               RFC 8067, DOI 10.17487/RFC8067, January 2017,
               <https://www.rfc-editor.org/info/rfc8067>.
 
-   [RFC1796]  Huitema, C., Postel, J., and S. Crocker, "Not All RFCs are
-              Standards", RFC 1796, DOI 10.17487/RFC1796, April 1995,
-              <https://www.rfc-editor.org/rfc/rfc1796>.
-
    [RFC8712]  Camarillo, G. and J. Livingood, "The IETF-ISOC
               Relationship", RFC 8712, DOI 10.17487/RFC8712, February
               2020, <https://www.rfc-editor.org/rfc/rfc8712>.
@@ -1345,10 +1337,6 @@ Table of Contents
 
    [ETHERNET] IEEE, "IEEE Standard for Ethernet", July 2022.  IEEE
               802.3-2022
-
-   [RFC1311]  Postel, J., "Introduction to the STD Notes", RFC 1311,
-              DOI 10.17487/RFC1311, March 1992,
-              <https://www.rfc-editor.org/rfc/rfc1311>.
 
    [RFC2026]  Bradner, S., "The Internet Standards Process -- Revision
               3", BCP 9, RFC 2026, DOI 10.17487/RFC2026, October 1996,
