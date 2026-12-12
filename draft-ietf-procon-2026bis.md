@@ -10,7 +10,7 @@ workgroup: procon
 keyword: process
 stand_alone: yes
 smart_quotes: no
-obsoletes: 1311, 1796, 2026, 5657, 6410, 7100, 7127, 8789, 9282
+obsoletes: 1311, 2026, 5657, 6410, 7100, 7127, 8789, 9282
 updates: 7475
 pi: [toc, sortrefs, symrefs]
 
@@ -56,7 +56,7 @@ document between stages, and the types of documents used during this
 process. It also addresses the intellectual property rights and
 copyright issues associated with the standards process.
 
-This document obsoletes RFC 1311, RFC 1796,
+This document obsoletes RFC 1311,
 RFC 2026, RFC 5657, RFC 6410, RFC 7100, RFC 7127,
 RFC 8789, and
 RFC 9282.  It also includes the changes from
@@ -226,6 +226,7 @@ When a document that is part of a subseries is obsoleted by a later
 RFC, the older document is removed from the subseries and
 replaced by the new RFC.
 
+Not all RFCs are standards.
 Not all specifications of protocols or services for the Internet
 should or will become Internet Standards or BCPs. Such non-standards
 track specifications are not subject to the rules for Internet
@@ -1190,7 +1191,8 @@ Change appeal deadline to 60 days (isue #90) (Sean).
 - Draft 13:
 Published RFCs do not remove the draft (C. M. Heard)
 Incorporate what's relevant from RFC 1311 and obsolete it.
-Remove redundant paragraph; obsolete RFC 1796.
+Remove redundant paragraph and only mention of 1796.
+Do not obsolete 1796.
 
 ## Individual draft
 
