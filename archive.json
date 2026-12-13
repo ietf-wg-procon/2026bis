@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-11-19T04:57:45.373206+00:00",
+  "timestamp": "2026-12-13T10:43:45.229515+00:00",
   "repo": "ietf-wg-procon/2026bis",
   "labels": [
     {
@@ -1349,7 +1349,7 @@
       "id": "I_kwDOMZ1wVs8AAAABGeXEsA",
       "title": "Use \"inactive\" not \"expired\" for drafts?",
       "url": "https://github.com/ietf-wg-procon/2026bis/issues/82",
-      "state": "OPEN",
+      "state": "CLOSED",
       "author": "richsalz",
       "authorAssociation": "COLLABORATOR",
       "assignees": [],
@@ -1358,8 +1358,8 @@
       ],
       "body": "From Brian's WGLC comments and subsequent threads:\n\n\"the datatracker that introduced the use of \"inactive\" plus the ability to switch a draft between active and inactive. As a practical matter, that seems more fit for purpose than the rigid \"6 months and you're gone\" laid down by RFC 2026. But I have to admit, it's not clearly editorial to s/expired/inactive/.\"\n\nAlso, there have been at least one attempt to say \"drafts never expire\" which didn't go anywhere, so we might want to keep the term as-is to avoid confusion with that issue.\n\nSo do we need active/inactive/expire clarification?",
       "createdAt": "2026-06-23T20:51:25Z",
-      "updatedAt": "2026-11-12T16:06:58Z",
-      "closedAt": null,
+      "updatedAt": "2026-12-11T15:19:10Z",
+      "closedAt": "2026-12-11T15:19:10Z",
       "comments": [
         {
           "author": "jariarkko",
@@ -1367,6 +1367,13 @@
           "body": "I'm not sure the data tracker has switched to use of active/inactive. I haven't talked to the people who have defined the behavior about this, but I'll observe the following:\n\n- Drafts that are not updated after longer than 6 months are actually marked as expired in the draft page or on the authors' pages. See for instance https://datatracker.ietf.org/person/jari.arkko@gmail.com\n\n- Drafts that have been replaced by something (e.g., a WG draft) are marked in their draft page in one part of the page as \"expired and archived\" and in another place on the same page as \"no longer active\". See for instance \"https://datatracker.ietf.org/doc/draft-eggert-procon-chair-delegate/\n\nPersonal proposal: let's not change the terminology.\n",
           "createdAt": "2026-11-12T16:06:46Z",
           "updatedAt": "2026-11-12T16:06:58Z"
+        },
+        {
+          "author": "richsalz",
+          "authorAssociation": "COLLABORATOR",
+          "body": "Closing with no action after discussion at IETF 127.",
+          "createdAt": "2026-12-11T15:19:10Z",
+          "updatedAt": "2026-12-11T15:19:10Z"
         }
       ]
     },
@@ -1384,7 +1391,7 @@
       ],
       "body": "RFC 1311 has text that does not appear in 2026bis. From email by Brian:\n\n\"This isn't as easy as it might seem. For example, 1311 says:\n\n       The general rule is that a separate STD number is used when the\n       specification is logically separable.  That is, logically\n       separable options are assigned distinct STD numbers while\n       amendments and non-optional extensions use the same STD number as\n       the base specification.\n\nSo to be honest I think there is work to be done before obsoleting 1311,\nand that work might be a distraction from getting 2026bis finalised.\"",
       "createdAt": "2026-06-23T21:01:34Z",
-      "updatedAt": "2026-11-15T04:03:34Z",
+      "updatedAt": "2026-12-11T16:24:54Z",
       "closedAt": null,
       "comments": [
         {
@@ -1434,7 +1441,7 @@
       "id": "I_kwDOMZ1wVs8AAAABG0K8wg",
       "title": "Better definition of deprecated, obsoleted-by",
       "url": "https://github.com/ietf-wg-procon/2026bis/issues/85",
-      "state": "OPEN",
+      "state": "CLOSED",
       "author": "richsalz",
       "authorAssociation": "COLLABORATOR",
       "assignees": [],
@@ -1443,9 +1450,17 @@
       ],
       "body": "From an email exchange https://mailarchive.ietf.org/arch/msg/procon/g66x82sl8q4kcw2_cSXHQyX3tyY/\n\nScott:\n\"Obsoleted by\" meant just that and no more\nHistoric meant - do not use (hopefully with a reason)  (e.g. RIPv1 - do not use because it did not support classless addressing)\n\nBrian:\nThat really isn't very clear in RFC 2026, and I don't think it's been used consistently in that sense. From time to time, people suggest that we need a formal definition of \"Deprecated\" too.\n\nScott:\nagreed - it is not as clear as it should have been\nand, thus, has not been  used consistently",
       "createdAt": "2026-06-26T13:23:18Z",
-      "updatedAt": "2026-10-29T13:40:59Z",
-      "closedAt": null,
-      "comments": []
+      "updatedAt": "2026-12-11T15:18:36Z",
+      "closedAt": "2026-12-11T15:18:36Z",
+      "comments": [
+        {
+          "author": "richsalz",
+          "authorAssociation": "COLLABORATOR",
+          "body": "Closing with no action after discussion at IETF 127.",
+          "createdAt": "2026-12-11T15:18:36Z",
+          "updatedAt": "2026-12-11T15:18:36Z"
+        }
+      ]
     },
     {
       "number": 88,
@@ -1486,7 +1501,7 @@
       "id": "I_kwDOMZ1wVs8AAAABSRoZ9w",
       "title": "Standardize conflict/dispute/complaint/appeal ?",
       "url": "https://github.com/ietf-wg-procon/2026bis/issues/89",
-      "state": "OPEN",
+      "state": "CLOSED",
       "author": "richsalz",
       "authorAssociation": "COLLABORATOR",
       "assignees": [],
@@ -1496,8 +1511,8 @@
       ],
       "body": "From https://datatracker.ietf.org/doc/statement-iesg-statement-on-the-conflict-resolution-and-appeals-processes/:\n\n  The subsections of Section 6.5 of [RFC2026](https://datatracker.ietf.org/doc/rfc2026/) use different terms (\u201cconflict\u201d, \u201cdispute\u201d, \u201ccomplaint\u201d, and \u201cappeal\u201d) interchangeably for the same conflict review and appeals processes.",
       "createdAt": "2026-09-21T00:23:58Z",
-      "updatedAt": "2026-11-12T07:51:20Z",
-      "closedAt": null,
+      "updatedAt": "2026-12-11T15:18:02Z",
+      "closedAt": "2026-12-11T15:18:02Z",
       "comments": [
         {
           "author": "timogerke",
@@ -1512,6 +1527,13 @@
           "body": "Rich, I agree with the alignment need.\n\nTimo, isn't there a distinction still in that an appeal is something which can be followed by a dispute and could potentially resolve either a dispute or a process failure... how would one say \"All appeals must include a detailed and specific description of the facts of the dispute\" (S 8.7.3) for instance unless one was able to use both the terms appeal and dispute?",
           "createdAt": "2026-11-12T07:51:19Z",
           "updatedAt": "2026-11-12T07:51:19Z"
+        },
+        {
+          "author": "richsalz",
+          "authorAssociation": "COLLABORATOR",
+          "body": "Closing with no action after discussion at IETF 127.",
+          "createdAt": "2026-12-11T15:18:02Z",
+          "updatedAt": "2026-12-11T15:18:02Z"
         }
       ]
     },
@@ -1543,7 +1565,7 @@
       "labels": [],
       "body": "The URL is https://authors.ietf.org/en/required-content\t\n\nWill this URL continue to exist at this location? Is there a better pointer?\n\n\n",
       "createdAt": "2026-11-12T16:10:21Z",
-      "updatedAt": "2026-11-14T18:56:03Z",
+      "updatedAt": "2026-12-11T15:17:12Z",
       "closedAt": null,
       "comments": [
         {
@@ -3575,6 +3597,114 @@
         "oid": "d68d94f4640807fa75ee66ac39cef7edf3b53081"
       },
       "comments": [],
+      "reviews": []
+    },
+    {
+      "number": 93,
+      "id": "PR_kwDOMZ1wVs8AAAABWF_krA",
+      "title": "Remove redundant text; obsolete 1796",
+      "url": "https://github.com/ietf-wg-procon/2026bis/pull/93",
+      "state": "CLOSED",
+      "author": "richsalz",
+      "authorAssociation": "COLLABORATOR",
+      "assignees": [],
+      "labels": [],
+      "body": "The paragraph \"In addition, not all RFCs...\" is repeats the paragraph directly before it.  Remove it, and make RFC 1796 obsolete.",
+      "createdAt": "2026-12-11T15:16:49Z",
+      "updatedAt": "2026-12-11T18:50:57Z",
+      "baseRepository": "ietf-wg-procon/2026bis",
+      "baseRefName": "main",
+      "baseRefOid": "d68d94f4640807fa75ee66ac39cef7edf3b53081",
+      "headRepository": "ietf-wg-procon/2026bis",
+      "headRefName": "rm-1796",
+      "headRefOid": "47066581605f826f918364e94cf738e939a9a195",
+      "closedAt": "2026-12-11T18:50:57Z",
+      "mergedAt": null,
+      "mergedBy": null,
+      "mergeCommit": null,
+      "comments": [],
+      "reviews": []
+    },
+    {
+      "number": 94,
+      "id": "PR_kwDOMZ1wVs8AAAABWF_8lw",
+      "title": "Required content is at authors.ietf.org",
+      "url": "https://github.com/ietf-wg-procon/2026bis/pull/94",
+      "state": "OPEN",
+      "author": "richsalz",
+      "authorAssociation": "COLLABORATOR",
+      "assignees": [],
+      "labels": [],
+      "body": "Thanks to Jean Mahoney\n\nFixes: #92",
+      "createdAt": "2026-12-11T15:17:10Z",
+      "updatedAt": "2026-12-11T20:20:45Z",
+      "baseRepository": "ietf-wg-procon/2026bis",
+      "baseRefName": "main",
+      "baseRefOid": "d68d94f4640807fa75ee66ac39cef7edf3b53081",
+      "headRepository": "ietf-wg-procon/2026bis",
+      "headRefName": "fix-92",
+      "headRefOid": "0398a3189613433c7d71b6e1569aaf2d785e5bfd",
+      "closedAt": null,
+      "mergedAt": null,
+      "mergedBy": null,
+      "mergeCommit": null,
+      "comments": [
+        {
+          "author": "becarpenter",
+          "authorAssociation": "NONE",
+          "body": "WFM",
+          "createdAt": "2026-12-11T20:20:45Z",
+          "updatedAt": "2026-12-11T20:20:45Z"
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "number": 95,
+      "id": "PR_kwDOMZ1wVs8AAAABWHE20g",
+      "title": "Incorporate relevant parts of 1311 and 1796 and obsolete them",
+      "url": "https://github.com/ietf-wg-procon/2026bis/pull/95",
+      "state": "OPEN",
+      "author": "richsalz",
+      "authorAssociation": "COLLABORATOR",
+      "assignees": [],
+      "labels": [],
+      "body": "Fixes: #83",
+      "createdAt": "2026-12-11T16:24:53Z",
+      "updatedAt": "2026-12-12T06:26:22Z",
+      "baseRepository": "ietf-wg-procon/2026bis",
+      "baseRefName": "main",
+      "baseRefOid": "d68d94f4640807fa75ee66ac39cef7edf3b53081",
+      "headRepository": "ietf-wg-procon/2026bis",
+      "headRefName": "rm-1311",
+      "headRefOid": "17f208f437812de462980b738d78cdf61cf414d8",
+      "closedAt": null,
+      "mergedAt": null,
+      "mergedBy": null,
+      "mergeCommit": null,
+      "comments": [
+        {
+          "author": "becarpenter",
+          "authorAssociation": "NONE",
+          "body": "I object to both the new obsoletions, see email for my suggestions.",
+          "createdAt": "2026-12-11T20:23:52Z",
+          "updatedAt": "2026-12-11T20:23:52Z"
+        },
+        {
+          "author": "richsalz",
+          "authorAssociation": "COLLABORATOR",
+          "body": "I'm confused: Your email https://mailarchive.ietf.org/arch/msg/procon/pr2LvmFhnDralX4vF2g240dcNio/ said to not obsolete 1796, but nothing about 1311.\r\n\r\n",
+          "createdAt": "2026-12-12T04:17:48Z",
+          "updatedAt": "2026-12-12T04:17:48Z"
+        },
+        {
+          "author": "becarpenter",
+          "authorAssociation": "NONE",
+          "body": "Yes, I was conflating two threads, sorry.",
+          "createdAt": "2026-12-12T06:26:22Z",
+          "updatedAt": "2026-12-12T06:26:22Z"
+        }
+      ],
       "reviews": []
     }
   ]
