@@ -4,11 +4,11 @@
 
 procon                                                           R. Salz
 Internet-Draft                                       Akamai Technologies
-Obsoletes: 1311, 1796, 2026, 5657, 6410, 7100,                S. Bradner
-           7127, 8789, 9282 (if approved)   Harvard University (retired)
-Updates: 7475 (if approved)                             11 December 2026
+Obsoletes: 1311, 2026, 5657, 6410, 7100, 7127,                S. Bradner
+           8789, 9282 (if approved)         Harvard University (retired)
+Updates: 7475 (if approved)                             13 December 2026
 Intended status: Best Current Practice                                  
-Expires: 14 June 2027
+Expires: 16 June 2027
 
 
                      The Internet Standards Process
@@ -23,11 +23,10 @@ Abstract
    process.  It also addresses the intellectual property rights and
    copyright issues associated with the standards process.
 
-   This document obsoletes RFC 1311, RFC 1796, RFC 2026, RFC 5657, RFC
-   6410, RFC 7100, RFC 7127, RFC 8789, and RFC 9282.  It also includes
-   the changes from RFC 7475.  If this document and [_2418bis] are
-   published as RFCs, then taken together the two of them make RFC 7475
-   obsolete.
+   This document obsoletes RFC 1311, RFC 2026, RFC 5657, RFC 6410, RFC
+   7100, RFC 7127, RFC 8789, and RFC 9282.  It also includes the changes
+   from RFC 7475.  If this document and [_2418bis] are published as
+   RFCs, then taken together the two of them make RFC 7475 obsolete.
 
 About This Document
 
@@ -54,7 +53,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 14 June 2027.
+   This Internet-Draft will expire on 16 June 2027.
 
 Copyright Notice
 
@@ -287,11 +286,12 @@ Table of Contents
    RFC, the older document is removed from the subseries and replaced by
    the new RFC.
 
-   Not all specifications of protocols or services for the Internet
-   should or will become Internet Standards or BCPs.  Such non-standards
-   track specifications are not subject to the rules for Internet
-   standardization.  Non-standards track specifications may be published
-   as "Experimental" or "Informational" RFCs; see Section 6.2.
+   Not all RFCs are standards.  Not all specifications of protocols or
+   services for the Internet should or will become Internet Standards or
+   BCPs.  Such non-standards track specifications are not subject to the
+   rules for Internet standardization.  Non-standards track
+   specifications may be published as "Experimental" or "Informational"
+   RFCs; see Section 6.2.
 
    The full list of all RFCs, including the subseries, and lists
    organized by status, can be found at [RFCED].
@@ -1224,7 +1224,8 @@ Table of Contents
 
    *  Draft 13: Published RFCs do not remove the draft (C.  M.  Heard)
       Incorporate what's relevant from RFC 1311 and obsolete it.  Remove
-      redundant paragraph; obsolete RFC 1796.
+      redundant paragraph and only mention of 1796.  Do not obsolete
+      1796.
 
 14.2.  Individual draft
 
