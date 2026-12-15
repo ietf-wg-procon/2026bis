@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-13T10:43:45.229515+00:00",
+  "timestamp": "2026-12-15T17:33:06.841812+00:00",
   "repo": "ietf-wg-procon/2026bis",
   "labels": [
     {
@@ -3662,7 +3662,7 @@
     {
       "number": 95,
       "id": "PR_kwDOMZ1wVs8AAAABWHE20g",
-      "title": "Incorporate relevant parts of 1311 and 1796 and obsolete them",
+      "title": "Incorporate relevant parts of 1311 and obsolete it",
       "url": "https://github.com/ietf-wg-procon/2026bis/pull/95",
       "state": "OPEN",
       "author": "richsalz",
@@ -3671,13 +3671,13 @@
       "labels": [],
       "body": "Fixes: #83",
       "createdAt": "2026-12-11T16:24:53Z",
-      "updatedAt": "2026-12-12T06:26:22Z",
+      "updatedAt": "2026-12-13T21:33:27Z",
       "baseRepository": "ietf-wg-procon/2026bis",
       "baseRefName": "main",
       "baseRefOid": "d68d94f4640807fa75ee66ac39cef7edf3b53081",
       "headRepository": "ietf-wg-procon/2026bis",
       "headRefName": "rm-1311",
-      "headRefOid": "17f208f437812de462980b738d78cdf61cf414d8",
+      "headRefOid": "f24ecfd0ce1a53856f1545b8b7bae58d8ffd1784",
       "closedAt": null,
       "mergedAt": null,
       "mergedBy": null,
@@ -3703,6 +3703,13 @@
           "body": "Yes, I was conflating two threads, sorry.",
           "createdAt": "2026-12-12T06:26:22Z",
           "updatedAt": "2026-12-12T06:26:22Z"
+        },
+        {
+          "author": "richsalz",
+          "authorAssociation": "COLLABORATOR",
+          "body": "Changed to remove 1796 text (not obsolete it) and just obsolete 1311",
+          "createdAt": "2026-12-13T21:33:27Z",
+          "updatedAt": "2026-12-13T21:33:27Z"
         }
       ],
       "reviews": []
