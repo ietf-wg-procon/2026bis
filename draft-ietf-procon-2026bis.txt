@@ -6,9 +6,9 @@ procon                                                           R. Salz
 Internet-Draft                                       Akamai Technologies
 Obsoletes: 2026, 5657, 6410, 7100, 7127, 8789,                S. Bradner
            9282 (if approved)               Harvard University (retired)
-Updates: 7475 (if approved)                             18 November 2026
+Updates: 7475 (if approved)                             17 December 2026
 Intended status: Best Current Practice                                  
-Expires: 22 May 2027
+Expires: 20 June 2027
 
 
                      The Internet Standards Process
@@ -53,7 +53,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 22 May 2027.
+   This Internet-Draft will expire on 20 June 2027.
 
 Copyright Notice
 
@@ -314,10 +314,9 @@ Table of Contents
 
    The format of an Internet-Draft is mostly the same as for an RFC.
    Full details, including the naming conventions and required contents,
-   can be found at [RFCED].  Of particular importance is the legal
+   can be found at [REQUIRED].  Of particular importance is the legal
    boilerplate and copyright as described in the "Copyright Notice"
-   section of https://authors.ietf.org/en/required-content
-   (https://authors.ietf.org/en/required-content).
+   section there.
 
    Internet-Drafts have no formal status, and are subject to change or
    removal at any time.  They are working documents and have no official
@@ -1225,6 +1224,7 @@ Table of Contents
       Change appeal deadline to 60 days (isue #90) (Sean).
 
    *  Draft 13: Published RFCs do not remove the draft (C.  M.  Heard)
+      Required content is found at authors.ietf.org (Jean Mahoney).
 
 14.2.  Individual draft
 
@@ -1341,6 +1341,9 @@ Table of Contents
 
    [ETHERNET] IEEE, "IEEE Standard for Ethernet", July 2022.  IEEE
               802.3-2022
+
+   [REQUIRED] "Required Content", n.d.,
+              <https://authors.ietf.org/en/required-content>.
 
    [RFC1311]  Postel, J., "Introduction to the STD Notes", RFC 1311,
               DOI 10.17487/RFC1311, March 1992,
